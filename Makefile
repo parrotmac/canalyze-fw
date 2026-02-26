@@ -30,7 +30,8 @@ OBJS = $(patsubst $(SRCDIR)/%.c, $(OBJDIR)/%.o, $(wildcard $(SRCDIR)/*.c))
 OBJS += $(patsubst $(SRCDIR)/%.s, $(OBJDIR)/%.o, $(wildcard $(SRCDIR)/*.s))
 
 # STM32Cube variables
-CUBELIBDIR = $(LIBDIR)/STM32Cube_FW_F0_V1.7.0
+#CUBELIBDIR = $(LIBDIR)/STM32Cube_FW_F0_V1.7.0
+CUBELIBDIR = $(LIBDIR)/STM32CubeF0
 CUBEOBJDIR = $(LIBDIR)/stm32cube
 CUBELIB = $(CUBEOBJDIR)/stm32cube.a
 HAL_SRCDIR = $(CUBELIBDIR)/Drivers/STM32F0xx_HAL_Driver/Src
@@ -48,6 +49,8 @@ INCLUDE = -I inc
 INCLUDE += -I $(CUBELIBDIR)/Drivers/CMSIS/Include
 INCLUDE += -I $(CUBELIBDIR)/Drivers/CMSIS/Device/ST/STM32F0xx/Include
 INCLUDE += -I $(CUBELIBDIR)/Drivers/STM32F0xx_HAL_Driver/Inc
+# INCLUDE += -I $(CUBELIBDIR)/Drivers/STM32F0xx_HAL_Driver/Src
+# INCLUDE += -I $(CUBELIBDIR)/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy
 INCLUDE += -I $(CUBELIBDIR)/Middlewares/ST/STM32_USB_Device_Library/Core/Inc
 
 # The dependency file names.

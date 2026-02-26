@@ -37,7 +37,7 @@ typedef struct can_bittiming {
     uint16_t brp;   /* Bit-rate prescaler */
 } Can_BitTimingTypeDef;
 
-extern CAN_HandleTypeDef can_handle;
+// extern CAN_HandleTypeDef can_handle;
 
 uint8_t can_init();
 void can_open_req(Can_BitTimingTypeDef* can_bittiming, uint8_t ctrlmode);
